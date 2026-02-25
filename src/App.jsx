@@ -7,7 +7,7 @@ import Contact from './components/Contact';
 import Services from './components/Services';
 import Login from './components/Login';
 import ProtectedRoute from './ProtectedRoute';
-//hi
+
 function Layout({ handleLogout, isAuthenticated }) {
   return (
     <>
